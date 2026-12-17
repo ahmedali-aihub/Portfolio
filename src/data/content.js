@@ -16,7 +16,7 @@ export const about = {
   paragraphs: [
     "I build the layer between large language models and real systems — retrieval pipelines that ground answers in truth, agents that plan and act across tools and calendars, and classical ML models that hold up under scrutiny.",
     "My work spans the full stack of applied AI: offline model training, explainability, API-first serving, and the orchestration logic that turns a language model into something that can actually get work done.",
-    "Currently building RAG pipelines and LLM agents at Yuva Intelli AI Solutions, while completing a Bachelor's degree in Artificial Intelligence & Machine Learning.",
+    "Currently an AI Trainer at TechZone Academy, building RAG pipelines and LLM agents, while completing a Bachelor's degree in Artificial Intelligence & Machine Learning.",
   ],
 };
 
@@ -231,10 +231,10 @@ export const experience = [
       "Worked on real-world data science projects — data preprocessing, exploratory analysis, model building, and predictive analytics — in Python, Pandas, NumPy, and Scikit-learn.",
   },
   {
-    role: "AI/ML Associate Engineer",
-    org: "Yuva Intelli AI Solutions",
+    role: "AI Trainer",
+    org: "TechZone Academy",
     period: "Jul 2025 — Present",
     description:
-      "Building RAG pipelines, LLM agents, and end-to-end ML workflows for production use cases.",
+      "Training and evaluating ML and NLP models, including face-recognition and speech-recognition systems, and building RAG pipelines and LLM agents with Python, FastAPI, LangChain and vector databases.",
   },
 ];
