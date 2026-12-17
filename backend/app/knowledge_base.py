@@ -22,7 +22,7 @@ EXPERIENCE = [
         "role": "AI Trainer",
         "org": "TechZone Academy",
         "period": "Jul 2025 — Present",
-        "description": "Teaching and mentoring learners through hands-on, project-based sessions in Python, scikit-learn, LangChain and FastAPI, while building and training RAG assistants, LLM agents and ML/NLP models, including face-recognition and speech-recognition systems, from training and explainability to API-first serving.",
+        "description": "Teaching and mentoring learners through hands-on, project-based sessions in Python, scikit-learn, LangChain and FastAPI, while building and training RAG assistants, LLM agents and ML/NLP models, including face-recognition and speech-recognition systems, from training and explainability to API-first serving. As an AI trainer and teacher he teaches, trains and mentors students and learners (yes, he does teach and train).",
     },
     {
         "role": "Data Scientist Intern",
