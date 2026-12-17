@@ -14,7 +14,7 @@ export const resume = {
   },
 
   summary:
-    "AI/ML engineer specialising in RAG pipelines, agentic LLM systems and production ML services, built with Python, FastAPI, LangChain and LangGraph. Currently an AI Trainer at TechZone Academy, training and shipping AI assistants, RAG systems and NLP features, while completing a Bachelor's degree in AI & Machine Learning (2025–2028). Comfortable across the full applied-AI stack, from model training and explainability to API-first serving and agent orchestration.",
+    "AI/ML engineer specialising in RAG pipelines, agentic LLM systems and production ML services, built with Python, FastAPI, LangChain and LangGraph. Currently an AI Trainer at TechZone Academy, teaching and building AI assistants, RAG systems and NLP features, while completing a Bachelor's degree in AI & Machine Learning (2025–2028). Comfortable across the full applied-AI stack, from model training and explainability to API-first serving and agent orchestration.",
 
   education: [
     {
@@ -32,9 +32,10 @@ export const resume = {
       place: "Hyderabad",
       period: "Jul 2025 – Present",
       bullets: [
+        "Teach Python, scikit-learn, LangChain and FastAPI through hands-on, project-based sessions.",
+        "Mentor learners in building RAG assistants and LLM agents, from vector search to API deployment.",
         "Train and evaluate ML and NLP models, including face-recognition and speech-recognition systems.",
-        "Build and tune LLM agents and RAG assistants with Python, FastAPI, LangChain and vector databases.",
-        "Own the ML workflow end to end, from training and explainability to API-first serving.",
+        "Cover the full ML workflow, from training and explainability to API-first serving.",
       ],
     },
     {

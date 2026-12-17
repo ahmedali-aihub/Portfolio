@@ -16,7 +16,7 @@ export const about = {
   paragraphs: [
     "I build the layer between large language models and real systems — retrieval pipelines that ground answers in truth, agents that plan and act across tools and calendars, and classical ML models that hold up under scrutiny.",
     "My work spans the full stack of applied AI: offline model training, explainability, API-first serving, and the orchestration logic that turns a language model into something that can actually get work done.",
-    "Currently an AI Trainer at TechZone Academy, building RAG pipelines and LLM agents, while completing a Bachelor's degree in Artificial Intelligence & Machine Learning.",
+    "Currently an AI Trainer at TechZone Academy, teaching and building RAG pipelines and LLM agents, while completing a Bachelor's degree in Artificial Intelligence & Machine Learning.",
   ],
 };
 
@@ -235,6 +235,6 @@ export const experience = [
     org: "TechZone Academy",
     period: "Jul 2025 — Present",
     description:
-      "Training and evaluating ML and NLP models, including face-recognition and speech-recognition systems, and building RAG pipelines and LLM agents with Python, FastAPI, LangChain and vector databases.",
+      "Teaching and mentoring learners through hands-on, project-based sessions in Python, scikit-learn, LangChain and FastAPI, while building and training RAG assistants, LLM agents and ML/NLP models, including face-recognition and speech-recognition systems, from training and explainability to API-first serving.",
   },
 ];
