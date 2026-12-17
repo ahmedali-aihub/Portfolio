@@ -14,7 +14,7 @@ export const resume = {
   },
 
   summary:
-    "AI/ML engineer specialising in RAG pipelines, agentic LLM systems and production ML services, built with Python, FastAPI, LangChain and LangGraph. Currently an AI/ML Associate Engineer at Yuva Intelli AI Solutions, shipping AI assistants, RAG systems and NLP features, while completing a Bachelor's degree in AI & Machine Learning (2025–2028). Comfortable across the full applied-AI stack, from model training and explainability to API-first serving and agent orchestration.",
+    "AI/ML engineer specialising in RAG pipelines, agentic LLM systems and production ML services, built with Python, FastAPI, LangChain and LangGraph. Currently an AI Trainer at TechZone Academy, training and shipping AI assistants, RAG systems and NLP features, while completing a Bachelor's degree in AI & Machine Learning (2025–2028). Comfortable across the full applied-AI stack, from model training and explainability to API-first serving and agent orchestration.",
 
   education: [
     {
@@ -27,14 +27,14 @@ export const resume = {
 
   experience: [
     {
-      role: "AI/ML Associate Engineer",
-      org: "Yuva Intelli AI Solutions",
-      place: "Nampally, Telangana",
+      role: "AI Trainer",
+      org: "TechZone Academy",
+      place: "Hyderabad",
       period: "Jul 2025 – Present",
       bullets: [
-        "Build AI assistants and RAG systems with Python, FastAPI, LangChain, Ollama and vector databases.",
-        "Develop LLM agents and NLP solutions, plus face-recognition and speech-recognition features.",
-        "Own ML workflows end to end, from training and explainability to API-first serving.",
+        "Train and evaluate ML and NLP models, including face-recognition and speech-recognition systems.",
+        "Build and tune LLM agents and RAG assistants with Python, FastAPI, LangChain and vector databases.",
+        "Own the ML workflow end to end, from training and explainability to API-first serving.",
       ],
     },
     {
