@@ -160,10 +160,20 @@ def build_documents() -> list[dict]:
 
     for job in EXPERIENCE:
         desc = job["description"] or "No further details published yet."
+        # Retrieval is TF-IDF, so it only matches the words a question uses. People
+        # ask about a "job", where he "works" or his "employer", not about
+        # "experience", so the text says those things in plain words.
+        current = (
+            " This is Ahmed's current job and current role: where he works now and "
+            "who his current employer is."
+            if "present" in job["period"].lower()
+            else ""
+        )
         docs.append({
             "id": f"experience-{job['org']}",
             "text": (
-                f"Experience: {job['role']} at {job['org']} ({job['period']}). {desc}"
+                f"Experience and work history (job, role, employer): {job['role']} at "
+                f"{job['org']} ({job['period']}). {desc}{current}"
             ),
         })
 
