@@ -19,10 +19,10 @@ HOBBIES = ["gym", "swimming", "travelling"]
 
 EXPERIENCE = [
     {
-        "role": "AI/ML Associate Engineer",
-        "org": "Yuva Intelli AI Solutions",
+        "role": "AI Trainer",
+        "org": "TechZone Academy",
         "period": "Jul 2025 — Present",
-        "description": "Building RAG pipelines, LLM agents, and end-to-end ML workflows for production use cases.",
+        "description": "Training and evaluating ML and NLP models, including face-recognition and speech-recognition systems, and building RAG pipelines and LLM agents with Python, FastAPI, LangChain and vector databases.",
     },
     {
         "role": "Data Scientist Intern",
@@ -127,7 +127,7 @@ ABOUT = (
     "classical ML models that hold up under scrutiny. My work spans the full stack of applied "
     "AI: offline model training, explainability, API-first serving, and the orchestration logic "
     "that turns a language model into something that can actually get work done. Currently "
-    "building RAG pipelines and LLM agents at Yuva Intelli AI Solutions, while completing a "
+    "an AI Trainer at TechZone Academy, building RAG pipelines and LLM agents, while completing a "
     "Bachelor's degree in Artificial Intelligence & Machine Learning."
 )
 
