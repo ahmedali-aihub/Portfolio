@@ -75,14 +75,6 @@ export const resume = {
         "Served via FastAPI behind a React storefront of ~140K products; deployed on Vercel, Render and Aiven.",
       ],
     },
-    {
-      name: "Agentic Conference Registration Bot",
-      kind: "Team Project",
-      stack: ["Serper API", "Playwright", "Headless Browsers"],
-      bullets: [
-        "Team-built agent that finds relevant conferences and completes registration autonomously via headless browsers.",
-      ],
-    },
   ],
 
   skills: [
