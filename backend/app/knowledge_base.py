@@ -77,12 +77,6 @@ PROJECTS = [
         "stack": ["TensorFlow / Keras", "Streamlit"],
     },
     {
-        "name": "Agentic Conference Registration Bot",
-        "category": "Team Project",
-        "description": "A team-built agent that searches for relevant conferences and completes registration autonomously — driving headless browsers through real-world signup flows.",
-        "stack": ["Serper API", "Playwright", "Headless Browsers"],
-    },
-    {
         "name": "Text-to-SQL / RAG Pipeline",
         "category": "RAG / Data",
         "description": "A natural-language-to-SQL pipeline that translates plain-English questions into structured MySQL queries, combining retrieval-augmented context with the Anthropic API.",

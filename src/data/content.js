@@ -210,16 +210,6 @@ export const projects = [
       ],
     },
   },
-  {
-    id: "conference-bot",
-    index: "02",
-    category: "Team Project",
-    name: "Agentic Conference Registration Bot",
-    description:
-      "A team-built agent that searches for relevant conferences and completes registration autonomously — driving headless browsers through real-world signup flows.",
-    stack: ["Serper API", "Playwright", "Headless Browsers"],
-    link: null,
-  },
 ];
 
 export const experience = [
