@@ -32,10 +32,10 @@ export const resume = {
       place: "Hyderabad",
       period: "Jul 2025 – Present",
       bullets: [
-        "Teach Python, scikit-learn, LangChain and FastAPI through hands-on, project-based sessions.",
-        "Mentor learners in building RAG assistants and LLM agents, from vector search to API deployment.",
+        "Lead hands-on AI/ML training in Python, scikit-learn, LangChain and FastAPI, built around real projects.",
+        "Mentor learners to build and ship RAG assistants and LLM agents, from embeddings and retrieval to live APIs.",
         "Train and evaluate ML and NLP models, including face-recognition and speech-recognition systems.",
-        "Cover the full ML workflow, from training and explainability to API-first serving.",
+        "Bring production practice into teaching: model evaluation, SHAP explainability and API-first serving.",
       ],
     },
     {
