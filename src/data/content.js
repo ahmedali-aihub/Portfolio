@@ -157,8 +157,18 @@ export const techStack = [
 
 export const projects = [
   {
-    id: "session-recommender",
+    id: "agentic-rag",
     index: "01",
+    category: "Agentic AI / RAG",
+    name: "Agentic RAG Support Assistant",
+    description:
+      "A LangGraph support agent that checks whether retrieved evidence actually answers a question, then replies with a citation, rewrites the query, or escalates to a human with a triage summary. Cross-encoder reranking cut hallucinated out-of-scope answers from 2/5 to 0/5.",
+    stack: ["LangGraph", "FastAPI", "Chroma", "React", "TypeScript"],
+    link: "https://github.com/ahmedali-aihub/Agentic-RAG-Support-Assistant-with-Confidence-Based-Escalation",
+  },
+  {
+    id: "session-recommender",
+    index: "02",
     category: "Recommender System",
     name: "Session-Based Recommender System",
     description:
