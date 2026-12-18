@@ -47,6 +47,12 @@ EDUCATION = [
 
 PROJECTS = [
     {
+        "name": "Agentic RAG Support Assistant",
+        "category": "Agentic AI / RAG",
+        "description": "Ahmed built this project, his agentic RAG project, to stop hallucinations: a LangGraph support agent that judges whether the retrieved evidence answers a question, then replies with a citation, rewrites the query once, or escalates to a human with a triage summary. It uses two-stage retrieval (Chroma, then cross-encoder reranking of 20 candidates down to the top 5); on an 11-question evaluation it cut hallucinated out-of-scope answers from 2/5 to 0/5 while still answering all 6 in-scope questions. A human-in-the-loop ticket queue embeds resolved answers back into the knowledge base, and it ships with 81 automated tests, CI and Docker. Code: https://github.com/ahmedali-aihub/Agentic-RAG-Support-Assistant-with-Confidence-Based-Escalation",
+        "stack": ["LangGraph", "FastAPI", "Chroma", "React", "TypeScript", "Docker"],
+    },
+    {
         "name": "Session-Based Recommender System",
         "category": "Recommender System",
         "description": "A GRU4Rec sequential model trained on e-commerce behavior data to predict next-item intent within a session, served through a FastAPI backend with a Streamlit interface for live exploration.",
