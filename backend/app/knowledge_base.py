@@ -11,6 +11,7 @@ PROFILE = {
     "age": 19,
     "location": "Hyderabad, India",
     "phone": "+91 90001 89973",
+    "email": "theahmedalii82@gmail.com",
     "github": "https://github.com/ahmedali-aihub",
     "linkedin": "https://www.linkedin.com/in/ahmed-ali-aiml2006/",
 }
@@ -208,7 +209,7 @@ def build_documents() -> list[dict]:
         "id": "contact",
         "text": (
             f"You can contact, reach, email, message, or get in touch with Ahmed through: "
-            f"phone {PROFILE['phone']}, GitHub {PROFILE['github']}, LinkedIn {PROFILE['linkedin']}. "
+            f"email {PROFILE['email']}, phone {PROFILE['phone']}, GitHub {PROFILE['github']}, LinkedIn {PROFILE['linkedin']}. "
             f"He is located in {PROFILE['location']}."
         ),
     })

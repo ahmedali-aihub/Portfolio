@@ -29,6 +29,7 @@ def is_contact_intent(message: str) -> bool:
 def contact_answer() -> str:
     return (
         "You can reach Ahmed directly:\n\n"
+        f"- **Email:** {PROFILE['email']}\n"
         f"- **Phone:** {PROFILE['phone']}\n"
         f"- **GitHub:** {PROFILE['github']}\n"
         f"- **LinkedIn:** {PROFILE['linkedin']}\n\n"
