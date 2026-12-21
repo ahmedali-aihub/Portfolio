@@ -11,6 +11,7 @@ mean stitching together two different partial answers, which is worse
 than just surfacing the error.
 """
 
+import asyncio
 import json
 import logging
 import re
@@ -101,7 +102,13 @@ async def stream_chat(user_message: str, context_chunks: list[str], history: lis
     errors: list[str] = []
     started = time.monotonic()
 
-    for model in FALLBACK_MODELS:
+    # Two passes over the chain: free models are often 429-ed all at once for
+    # a few seconds, so a short pause and one more sweep rescues most of
+    # those failures. CHAIN_DEADLINE still bounds the total time.
+    attempts = [(m, i == 0 and n == 0) for n in range(2) for i, m in enumerate(FALLBACK_MODELS)]
+    for model, _first in attempts:
+        if model == FALLBACK_MODELS[0] and errors:
+            await asyncio.sleep(3)
         # Stop starting new attempts once the client is about to time out —
         # better to report the failure than to hang with no answer at all.
         if time.monotonic() - started > CHAIN_DEADLINE:
