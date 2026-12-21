@@ -38,7 +38,6 @@ export default function Preloader({ onReveal, onComplete }) {
   const sc = mode === "full" ? 1 : mode === "short" ? 0.35 : 0.12;
   const [exiting, setExiting] = useState(false);
   const [done, setDone] = useState(false);
-  const counterRef = useRef(null);
   const revealRef = useRef(onReveal);
   revealRef.current = onReveal;
 
@@ -78,15 +77,6 @@ export default function Preloader({ onReveal, onComplete }) {
     };
   }, [raw, t]);
 
-  useEffect(() => {
-    const unsub = value.on("change", (v) => {
-      if (counterRef.current) {
-        counterRef.current.textContent = String(Math.round(v)).padStart(3, "0");
-      }
-    });
-    return unsub;
-  }, [value]);
-
   const reveal = (delay) => ({
     initial: still ? { opacity: 0 } : { y: "105%" },
     animate: still ? { opacity: 1 } : { y: "0%" },
@@ -124,7 +114,7 @@ export default function Preloader({ onReveal, onComplete }) {
             <span>© {new Date().getFullYear()}</span>
           </motion.div>
 
-          {/* name, counter, progress */}
+          {/* name, progress */}
           <motion.div
             className="absolute inset-x-0 bottom-0 px-6 sm:px-10 pb-7"
             animate={exiting && !still ? { opacity: 0, y: 14 } : { opacity: 1, y: 0 }}
@@ -148,9 +138,6 @@ export default function Preloader({ onReveal, onComplete }) {
                   </motion.span>
                 </span>
               </div>
-              <span className="font-display text-4xl sm:text-5xl font-light tracking-tight tabular-nums text-[var(--color-ink-dim)]">
-                <span ref={counterRef}>000</span>
-              </span>
             </div>
             <div className="relative h-px w-full bg-[var(--color-line)] overflow-hidden">
               <motion.span
